@@ -21,6 +21,8 @@ The presentations this skill creates look like they were designed by a professio
 
 The skill operates in two phases. Phase 1 can be skipped if the user already has a storyboard.
 
+For a new investment deck, material restructuring or an explicit flow test, use the engagement's storyboard adapter and the optional `storyboard-ab-testing` skill when available. Compare the existing outline or first draft with two structures before visual production. Keep candidate maps separate from approved files. Carry the selected order into Phase 2. Skip this step for a settled sequence or a local edit. Step 6 tests visual design separately.
+
 ### Phase 1: Storyboard Creation (if needed)
 
 If no storyboard exists, create one through research and synthesis.
@@ -70,7 +72,7 @@ Also include:
 - **Graphics to produce** inventory (numbered list of every visual asset)
 - **Case studies** section (if applicable)
 
-Save as `storyboard.md` in the project directory. Present to user for review before proceeding.
+For a new, authorized storyboard, save as `storyboard.md` in the project directory. Respect any existing master and review-only scope. Present the proposed sequence once if approval is still needed.
 
 ### Phase 2: Visual Production
 
